@@ -63,12 +63,23 @@ The script is tested against a stub of the API (`test/refresh-prices.test.ts`) a
 - **A processor:** add a row to `cpus.json` with both scores and the PassMark page. The id is the lowercased name with non-alphanumerics as hyphens.
 - **A listing:** add a row to `listings.json` with a `mk-` id, then run `npm test`.
 
+### GMKtec store
+
+The `mk-gmktec-` rows were checked against GMKtec's US AMD mini PC collection (`gmktec.com/collections/amd-mini-pc`) on 2026-11-30. Each `source` links to its product page. There is one row per configuration a buyer would consider. Prices are the store's US prices, and each list price is in `notes`. Memory limits (`maxRam`) are from each product page's spec table. Where a page gives two figures, the lower one is used.
+
+- **Barebones:** each total adds a memory kit and the report's $210 2 TB NVMe to the barebone. The [96 GB Crucial CT2K48G56C46S5 2×48 GB DDR5-5600 SO-DIMM kit](https://www.newegg.com/crucial-ddr5-classic-96gb-ddr5-5600-cas-latency-cl46-laptop-memory/p/N82E16820156362) costs $1,619 at Newegg. The [64 GB G.Skill Ripjaws F5-4800S4039A32GX2-RS 2×32 GB DDR5-4800 SO-DIMM kit](https://www.newegg.com/g-skill-ripjaws-so-dimm-64gb-ddr5-4800-cas-latency-cl40-laptop-memory/p/N82E16820374396) costs $1,129.99 at Newegg and is used when the machine tops out at 64 GB. Both kits were in stock on 2026-11-30. These totals are static and don't follow the Settings page.
+- **NEO-X1 Pro:** these rows include a graphics card that agents don't use. Their power estimate leaves the GPU out, so real running costs are higher.
+- **16 GB machines:** these configurations are listed so they show up as unable to hold an agent at the default settings. Their upgrade limits are in each listing's `maxRam` field.
+- **Left out:** the G11 (Ryzen Embedded R2514), sold out for US delivery, and the M8 (Ryzen 5 PRO 6650H), whose listed US configurations are sold out.
+
+The processor scores, PassMark comparison sources and snapshot dates for these listings, including the refreshed Ryzen AI Max+ 395, are in `src/data/cpus.json`.
+
 ## Still missing
 
 These processors have no scores yet, so listings using them were dropped. They are the next research batch.
 
 - **Intel:** i5-14500T, i5-14500, i7-14700, i9-14900K, Core Ultra 5 225, Ultra 5 245K, Ultra 7 265K, Ultra 5 125H, Ultra 7 155H, Ultra 9 185H, Ultra 7 255H, Ultra 9 285H, N100, i3-N305, i5-12450H, i7-12700H, i9-12900H, i9-13900H, i5-1240P, i7-1260P, i5-11500, i5-8350U, i7-8665U, i5-1135G7, i7-1165G7, i5-1145G7, i7-1185G7.
 - **Xeon Scalable and W, common in used workstations and servers:** Silver 4114, 4210; Gold 5122, 6130, 6136, 6150, 6152, 6154, 6234, 6240, 6244, 6246; W-2133, W-2155, w7-2495X; E5-2699 v4; Core i7-7820X, i9-7900X.
-- **AMD:** Ryzen AI 9 365, Ryzen 7 8745HS, Ryzen 9 8945HS, Ryzen 9 9955HX, Ryzen AI Max+ PRO 495.
+- **AMD:** Ryzen AI 9 365, Ryzen 7 8745HS.
 - **Apple:** M2, M2 Pro, M2 Max, M2 Ultra, M3, M3 Pro, M3 Max, M3 Ultra, M4, M4 Pro, M4 Max, M5, M5 Pro (15-core), M5 Ultra.
 - **Price classes not yet covered:** new towers and workstations (Dell Pro Max, HP Z2/Z4, ThinkStation P3/P5/P8, System76, Puget) and used Ryzen and Core desktop builds.
