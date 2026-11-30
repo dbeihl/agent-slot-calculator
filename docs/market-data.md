@@ -69,10 +69,10 @@ The `mk-gmktec-` rows were checked against GMKtec's US AMD mini PC collection (`
 
 - **Barebones:** each total adds a memory kit and the report's $210 2 TB NVMe to the barebone. The [96 GB Crucial CT2K48G56C46S5 2×48 GB DDR5-5600 SO-DIMM kit](https://www.newegg.com/crucial-ddr5-classic-96gb-ddr5-5600-cas-latency-cl46-laptop-memory/p/N82E16820156362) costs $1,619 at Newegg. The [64 GB G.Skill Ripjaws F5-4800S4039A32GX2-RS 2×32 GB DDR5-4800 SO-DIMM kit](https://www.newegg.com/g-skill-ripjaws-so-dimm-64gb-ddr5-4800-cas-latency-cl40-laptop-memory/p/N82E16820374396) costs $1,129.99 at Newegg and is used when the machine tops out at 64 GB. Both kits were in stock on 2026-11-30. These totals are static and don't follow the Settings page.
 - **NEO-X1 Pro:** these rows include a graphics card that agents don't use. Their power estimate leaves the GPU out, so real running costs are higher.
-- **16 GB machines:** the 16 GB-only models are listed so they show up as unable to hold an agent at the default settings.
+- **16 GB machines:** these configurations are listed so they show up as unable to hold an agent at the default settings. Their upgrade limits are in each listing's `maxRam` field.
 - **Left out:** the G11 (Ryzen Embedded R2514), sold out for US delivery, and the M8 (Ryzen 5 PRO 6650H), whose listed US configurations are sold out.
 
-Thirteen processors were added for these rows, each from a PassMark comparison page and rechecked on 2026-11-30. The existing Ryzen AI Max+ 395 row was also refreshed to 54,719 CPU Mark and 4,143 single-thread rating from its PassMark comparison page.
+The processor scores, PassMark comparison sources and snapshot dates for these listings, including the refreshed Ryzen AI Max+ 395, are in `src/data/cpus.json`.
 
 ## Still missing
 
