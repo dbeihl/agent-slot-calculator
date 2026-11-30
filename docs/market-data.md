@@ -65,14 +65,14 @@ The script is tested against a stub of the API (`test/refresh-prices.test.ts`) a
 
 ### GMKtec store
 
-The `mk-gmktec-` rows added on 2026-11-08 come from GMKtec's AMD mini PC collection (`gmktec.com/collections/amd-mini-pc`), read through the store's product data that day, with each row's `source` linking its product page. One row per configuration a buyer would consider. Prices are the store's sale prices, and the list price is in `notes`. Memory limits (`maxRam`) are from each product page's spec table; where a page gives two figures, the lower one is used.
+The `mk-gmktec-` rows were checked against GMKtec's US AMD mini PC collection (`gmktec.com/collections/amd-mini-pc`) on 2026-11-30. Each `source` links to its product page. There is one row per configuration a buyer would consider. Prices are the store's US prices, and each list price is in `notes`. Memory limits (`maxRam`) are from each product page's spec table. Where a page gives two figures, the lower one is used.
 
-- **Barebones:** each barebone is a complete working machine: the barebone, a 96 GB DDR5 SO-DIMM kit (Crucial 2×48 GB, $899.99, Newegg) or a 64 GB kit (G.Skill 2×32 GB, $900, DatacenterDisk) where the box tops out at 64 GB, and the report's $210 2 TB NVMe. These totals are static and don't follow the Settings page.
+- **Barebones:** each total adds a memory kit and the report's $210 2 TB NVMe to the barebone. The 96 GB Crucial 2×48 GB DDR5 SO-DIMM kit costs $1,619 at Newegg (in stock on 2026-11-30). The 64 GB G.Skill Ripjaws 2×32 GB DDR5 SO-DIMM kit costs $1,099.99 at DatacenterDisk (in stock on 2026-11-29) and is used when the machine tops out at 64 GB. These totals are static and don't follow the Settings page.
 - **NEO-X1 Pro:** these rows include a graphics card that agents don't use. Their power estimate leaves the GPU out, so real running costs are higher.
 - **16 GB machines:** the 16 GB-only models are listed so they show up as unable to hold an agent at the default settings.
-- **Left out:** the G11 (Ryzen Embedded R2514), sold out for US delivery.
+- **Left out:** the G11 (Ryzen Embedded R2514), sold out for US delivery, and the M8 (Ryzen 5 PRO 6650H), whose listed US configurations are sold out.
 
-Thirteen processors were added for these rows, each from a PassMark comparison page found through web search. The 7730U and 6950H rows use older snapshots (2025-02 and an undated page read in 2026-11) because those pages could be tied to an exact URL. The report's EVO-X2 preset gets 11 agents and the market rows 14, because PassMark's figure for the 395 rose from 54,530 to 55,040. That 1% crosses the point where a seventh simultaneous build fits the CPU at the default settings.
+Thirteen processors were added for these rows, each from a PassMark comparison page and rechecked on 2026-11-30. The existing Ryzen AI Max+ 395 row was also refreshed to 54,719 CPU Mark and 4,143 single-thread rating from its PassMark comparison page.
 
 ## Still missing
 

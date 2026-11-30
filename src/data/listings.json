@@ -355,9 +355,9 @@
   "condition": "new",
   "form": "mini",
   "ramSoldered": true,
-  "source": "https://smarthomecompared.com/mini-pcs/gmktec-evo-x2-128gb-2tb-vs-gmktec-evo-x3-128gb-2tb",
-  "seen": "2026-10",
-  "notes": "Comparison page updated Oct 2026. Notebookcheck (2026-07-18) also cites ~$3,649 on Amazon and a new 128 GB/1 TB version $150 cheaper. A conflicting $1,999.99 GMKtec-store figure (geekchamp) was seen but not used."
+  "source": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $3,649.99 (list $3,999.99). 128 GB LPDDR5X, soldered."
  },
  {
   "id": "mk-gmktec-evo-x3-ryzen-ai-max-395-128-gb-2-tb",
@@ -368,9 +368,9 @@
   "condition": "new",
   "form": "mini",
   "ramSoldered": true,
-  "source": "https://www.gmktec.com/collections/all",
-  "seen": "2026-10",
-  "notes": "GMKtec US store sale price 'from $3,799.99' (regular $4,100). Launch price $3,600 per Notebookcheck. Adds OCuLink vs EVO-X2."
+  "source": "https://www.gmktec.com/products/gmktec-evo-x3-ai-mini-pc-amd-ryzen-ai-max-395",
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $3,799.99 (list $4,100.00). 128 GB LPDDR5X, soldered; adds OCuLink vs EVO-X2."
  },
  {
   "id": "mk-minisforum-ai-x1-pro-ryzen-ai-9-hx-370-64-gb-1-t",
@@ -1022,8 +1022,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08. 192 GB LPDDR5X, soldered."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $6,799.00 (list $6,799.00). 192 GB LPDDR5X, soldered."
  },
  {
   "id": "mk-gmktec-evo-x2-395-128-gb-1-tb",
@@ -1036,8 +1036,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $3,999.99). 128 GB LPDDR5X, soldered."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $3,499.99 (list $3,999.99). 128 GB LPDDR5X, soldered."
  },
  {
   "id": "mk-gmktec-evo-x2-395-64-gb-1-tb",
@@ -1050,8 +1050,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $2,599.99). 64 GB LPDDR5X, soldered."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $2,199.99 (list $2,599.99). 64 GB LPDDR5X, soldered."
  },
  {
   "id": "mk-gmktec-neo-x1-pro-9955hx3d-rtx-5070-64-gb",
@@ -1063,8 +1063,8 @@
   "condition": "new",
   "form": "sff",
   "source": "https://www.gmktec.com/products/gmktec-neo-x1-pro-modt-gaming-pc-amd-ryzen-9-9955hx3d-nvidia-geforce-rtx-5070",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $3,699.99). Includes an RTX 5070 12 GB that agents do not use; the power estimate leaves the GPU out, so real power is higher. GMKtec lists up to 96 GB DDR5-5600."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $3,199.99 (list $3,699.99). Includes an RTX 5070 12 GB that agents do not use; the power estimate leaves the GPU out, so real power is higher. GMKtec lists up to 96 GB DDR5-5600."
  },
  {
   "id": "mk-gmktec-neo-x1-pro-9955hx-rtx-5060-ti-32-gb",
@@ -1076,32 +1076,36 @@
   "condition": "new",
   "form": "sff",
   "source": "https://www.gmktec.com/products/gmktec-neo-x1-pro-modt-gaming-pc-amd-ryzen-9-9955hx3d-nvidia-geforce-rtx-5070",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $2,699.99). Includes an RTX 5060 Ti 8 GB that agents do not use; the power estimate leaves the GPU out, so real power is higher. GMKtec lists up to 96 GB DDR5-5600."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $2,199.99 (list $2,699.99). Includes an RTX 5060 Ti 8 GB that agents do not use; the power estimate leaves the GPU out, so real power is higher. GMKtec lists up to 96 GB DDR5-5600."
  },
  {
   "id": "mk-gmktec-evo-x1-pro-hx-470-64-gb",
   "name": "GMKtec EVO-X1 Pro · Ryzen AI 9 HX 470 · 64 GB / 1 TB",
   "cpu": "amd-ryzen-ai-9-hx-470",
   "ram": 64,
+  "maxRam": 64,
+  "ramSoldered": true,
   "price": 1600,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-evo-x1-pro-ai-mini-pc-amd-ryzen-ai-9-hx-470",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $2,299.99)."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $1,599.99 (list $2,299.99). 64 GB onboard LPDDR5, non-upgradeable."
  },
  {
   "id": "mk-gmktec-evo-x1-hx-370-32-gb",
   "name": "GMKtec EVO-X1 · Ryzen AI 9 HX 370 · 32 GB / 1 TB",
   "cpu": "amd-ryzen-ai-9-hx-370",
   "ram": 32,
+  "maxRam": 64,
+  "ramSoldered": true,
   "price": 1150,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-9-hx-370-evo-x1-ai-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $1,399.99)."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $1,149.99 (list $1,399.99). Onboard LPDDR5X, non-upgradeable; the spec lists 32 GB / 64 GB configurations."
  },
  {
   "id": "mk-gmktec-k11-8945hs-32-gb",
@@ -1113,8 +1117,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-9-8945hs-nucbox-k11",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $1,199.99). 2 SO-DIMM slots, up to 96 GB."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $999.99 (list $1,199.99). 2 SO-DIMM slots, up to 96 GB."
  },
  {
   "id": "mk-gmktec-k11-8945hs-barebone-96-gb",
@@ -1122,12 +1126,12 @@
   "cpu": "amd-ryzen-9-8945hs",
   "ram": 96,
   "maxRam": 96,
-  "price": 1820,
+  "price": 2539,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-9-8945hs-nucbox-k11",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08: barebone $709.99 (no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $899.99 (newegg.com/crucial-ddr5-classic-96gb-ddr5-5600-cas-latency-cl46-laptop-memory, 2026-10) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 96 GB. Static total: it does not follow the Settings page."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store barebone price on 2026-11-30: $709.99 (list $709.99; no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $1,619.00 (Newegg, in stock, 2026-11-30) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 96 GB. Static total: it does not follow the Settings page."
  },
  {
   "id": "mk-gmktec-k8-plus-8845hs-32-gb",
@@ -1139,8 +1143,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-nucbox-k8-plus-mini-pc-amd-ryzen%E2%84%A2-7-8845hs",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $1,099.99). 2 SO-DIMM slots, up to 128 GB."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $919.99 (list $1,099.99). 2 SO-DIMM slots, up to 128 GB."
  },
  {
   "id": "mk-gmktec-k8-plus-8845hs-barebone-96-gb",
@@ -1148,12 +1152,12 @@
   "cpu": "amd-ryzen-7-8845hs",
   "ram": 96,
   "maxRam": 128,
-  "price": 1520,
+  "price": 2239,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-nucbox-k8-plus-mini-pc-amd-ryzen%E2%84%A2-7-8845hs",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08: barebone $409.99 (no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $899.99 (newegg.com/crucial-ddr5-classic-96gb-ddr5-5600-cas-latency-cl46-laptop-memory, 2026-10) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 128 GB. Static total: it does not follow the Settings page."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store barebone price on 2026-11-30: $409.99 (list $619.99; no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $1,619.00 (Newegg, in stock, 2026-11-30) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 128 GB. Static total: it does not follow the Settings page."
  },
  {
   "id": "mk-gmktec-k12-h-255-32-gb",
@@ -1165,8 +1169,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-k12-amd-ryzen%E2%84%A2-7-h-255-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $1,099.99). 2 SO-DIMM slots, up to 96 GB per the spec table."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $919.99 (list $1,099.99). 2 SO-DIMM slots, up to 96 GB per the spec table."
  },
  {
   "id": "mk-gmktec-k12-h-255-barebone-96-gb",
@@ -1174,12 +1178,12 @@
   "cpu": "amd-ryzen-7-h-255",
   "ram": 96,
   "maxRam": 96,
-  "price": 1470,
+  "price": 2189,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-k12-amd-ryzen%E2%84%A2-7-h-255-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08: barebone $359.99 (no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $899.99 (newegg.com/crucial-ddr5-classic-96gb-ddr5-5600-cas-latency-cl46-laptop-memory, 2026-10) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 96 GB. Static total: it does not follow the Settings page."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store barebone price on 2026-11-30: $359.99 (list $559.99; no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $1,619.00 (Newegg, in stock, 2026-11-30) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 96 GB. Static total: it does not follow the Settings page."
  },
  {
   "id": "mk-gmktec-k16-7735hs-32-gb",
@@ -1190,8 +1194,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-k16-mini-pc-amd-ryzen-7-7735hs",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $899.99)."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $619.99 (list $899.99)."
  },
  {
   "id": "mk-gmktec-m6-ultra-7640hs-32-gb",
@@ -1203,8 +1207,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen-5-7640hs-mini-pc-nucbox-m6-ultra",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $749.99). 2 SO-DIMM slots, up to 128 GB."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $679.99 (list $799.99). 2 SO-DIMM slots, up to 128 GB."
  },
  {
   "id": "mk-gmktec-m6-ultra-7640hs-barebone-96-gb",
@@ -1212,12 +1216,12 @@
   "cpu": "amd-ryzen-5-7640hs",
   "ram": 96,
   "maxRam": 128,
-  "price": 1380,
+  "price": 2099,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen-5-7640hs-mini-pc-nucbox-m6-ultra",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08: barebone $269.99 (no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $899.99 (newegg.com/crucial-ddr5-classic-96gb-ddr5-5600-cas-latency-cl46-laptop-memory, 2026-10) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 128 GB. Static total: it does not follow the Settings page."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store barebone price on 2026-11-30: $269.99 (list $399.99; no memory, storage or OS) + Crucial 96 GB (2×48 GB) DDR5-5600 SO-DIMM kit $1,619.00 (Newegg, in stock, 2026-11-30) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 128 GB. Static total: it does not follow the Settings page."
  },
  {
   "id": "mk-gmktec-m7-ultra-6850u-32-gb",
@@ -1228,8 +1232,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-7-pro-6850u-mini-pc-gmktec-m7-ultra",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $849.99)."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $749.99 (list $849.99)."
  },
  {
   "id": "mk-gmktec-m5-ultra-7730u-32-gb",
@@ -1240,8 +1244,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-nucbox-m5-ultra-amd-ryzen-7-7730u-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08; in stock for US delivery only."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $559.99 (list $799.99); in stock for US delivery only."
  },
  {
   "id": "mk-gmktec-m7-pro-6950h-barebone-64-gb",
@@ -1249,12 +1253,12 @@
   "cpu": "amd-ryzen-9-pro-6950h",
   "ram": 64,
   "maxRam": 64,
-  "price": 1450,
+  "price": 1710,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-nucbox-m7-pro-mini-pc-amd-ryzen%E2%84%A2-9-pro-6950h",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08: barebone $339.99 (no memory, storage or OS) + G.Skill 64 GB (2×32 GB) DDR5 SO-DIMM kit $900 (datacenterdisk.com/ram/laptop/ddr5/64gb, 2026-10-05) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 64 GB. Static total: it does not follow the Settings page. Clearance; the 32 GB configurations are sold out."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store barebone price on 2026-11-30: $399.99 (list $619.99; no memory, storage or OS) + G.Skill Ripjaws 64 GB (2×32 GB) DDR5 SO-DIMM kit $1,099.99 (DatacenterDisk, in stock, 2026-11-29) + 2 TB NVMe $210 (the report’s boot-drive price, as on the Settings page). GMKtec lists 2 SO-DIMM slots, up to 64 GB. Static total: it does not follow the Settings page. Clearance; the 32 GB configurations are sold out."
  },
  {
   "id": "mk-gmktec-g10-3500u-16-gb",
@@ -1265,8 +1269,8 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-g10-amd-ryzen-5-3500u-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $389.99)."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $329.99 (list $389.99)."
  },
  {
   "id": "mk-gmktec-g11-plus-3500u-16-gb",
@@ -1277,31 +1281,19 @@
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-g11-plus-amd-ryzen-5-3500u-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $309.99 (listed compare-at price $299.99)."
  },
  {
   "id": "mk-gmktec-m5s-5400u-16-gb",
   "name": "GMKtec M5S · Ryzen 3 5400U · 16 GB / 512 GB",
   "cpu": "amd-ryzen-3-5400u",
   "ram": 16,
-  "price": 380,
+  "price": 570,
   "condition": "new",
   "form": "mini",
   "source": "https://www.gmktec.com/products/gmktec-m5s-amd-ryzen-3-5400u-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $569.99)."
- },
- {
-  "id": "mk-gmktec-m8-6650h-16-gb",
-  "name": "GMKtec M8 · Ryzen 5 PRO 6650H · 16 GB / 512 GB",
-  "cpu": "amd-ryzen-5-pro-6650h",
-  "ram": 16,
-  "price": 390,
-  "condition": "new",
-  "form": "mini",
-  "source": "https://www.gmktec.com/products/gmktec-m8-amd-ryzen-5-pro-6650h-mini-pc",
-  "seen": "2026-11-08",
-  "notes": "GMKtec store price on 2026-11-08 (list $479.99)."
+  "seen": "2026-11-30",
+  "notes": "GMKtec US store price on 2026-11-30: $569.99 (list $569.99)."
  }
 ]
