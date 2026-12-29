@@ -29,5 +29,9 @@
     "@types/three": "^0.187.0",
     "typescript": "^6.0.3",
     "vitest": "^5.0.5"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "domutils": "^4.1.2"
   }
 }
